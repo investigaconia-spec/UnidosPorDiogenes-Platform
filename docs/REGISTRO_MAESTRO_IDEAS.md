@@ -1,5 +1,5 @@
 # Registro maestro de ideas y decisiones — Unidos por Diógenes
-Fecha: 2026-11-27 | Versión: 1.1 | Estado: registro de propuestas, no implementación.
+Fecha: 2026-11-27 | Versión: 1.2 | Estado: registro de propuestas, no implementación.
 Fuente: conversación de planificación con el promotor. Este documento conserva ideas para evaluarlas antes de aprobar el alcance. No contiene datos bancarios, médicos privados, firmas ni credenciales.
 
 ## 1. Objetivo y prioridades acordadas
@@ -51,6 +51,49 @@ El visitante podrá pulsar un corazón disponible, elegir varios o indicar un im
 Fecha: 2026-11-27. Requisito explícito aprobado para integrar al diseño inicial del libro interactivo: no imponer mínimo propio de campaña; aceptar cualquier cantidad que admita el medio de pago. RD$200 es referencia simbólica, nunca condición de participación. La persona puede fraccionar un corazón como quiera, aportar a uno parcialmente completado o elegir varios. Mostrar llenado proporcional: RD$10 = 5%, RD$25 = 12.5%, RD$50 = 25%, RD$75 = 37.5%, RD$100 = 50%, RD$150 = 75%, RD$200 = 100%. Varias personas pueden completar un mismo corazón; ejemplo 25 + 50 + 25 + 100 = RD$200. Aportaciones superiores llenan varios corazones y conservan el remanente. Una palabra completa se revela al completar su corazón; la revelación parcial de letras es una alternativa visual futura pendiente de decisión.
 Mensaje inclusivo: «No necesitas donar un corazón completo. Un pedacito del tuyo también puede escribir nuestra historia». «Cada peso cuenta». Hashtag candidato: #CadaPedacitoCuenta. Igual reconocimiento y acceso al PDF dedicado y firmado para cualquier aporte, sujeto a autorización de firma y mecanismo de entrega de IDEA-004. No presionar ni jerarquizar donantes por importe.
 Control técnico: almacenar montos monetarios exactos en unidades menores enteras, sin redondear ni perder fracciones; registrar moneda original y conversión con regla explícita; usar transacciones atómicas, identificadores únicos y conciliación. La suma de asignaciones jamás excederá los fondos elegibles verificados. No duplicar aportes, no completar corazones por clics, no sumar transferencias internas. Distinguir transacciones reales, corazones completos, fracciones y palabras reveladas. Definir tratamiento de devoluciones y comisiones antes de producción. Probar aportes pequeños, múltiples, simultáneos, externos, duplicados, devoluciones y cumplimiento exacto de la meta. La experiencia no debe agregar fricción a quien solo desea transferir.
+
+### IDEA-007 — Desarrollo literario e impacto social
+Fecha: 2026-11-27. Estado: propuesta registrada para estudio conjunto y aprobación editorial final; no obra redactada ni implementación.
+Petición del promotor: fundamentar la historia en exactamente 10,000 palabras reales y en los valores de familia, integración, amor, solidaridad, humanidad, fraternidad y amistad. Crear una historia breve con enganche, capaz de despertar interés por seguir leyendo y generar impacto social mediante la solidaridad. No limitarse a una colección de reflexiones ni a un mensaje publicitario; dejar una lectura positiva, memorable y compartible en familia.
+Formato candidato: novela corta de ficción social y familiar, accesible a jóvenes y adultos, con trama continua, personajes, conflictos, incertidumbre, reconciliación y desenlace esperanzador. Ambientación propuesta: un pueblo dominicano. Título provisional: «El día que diez mil corazones cambiaron el mundo». Alternativas literarias de IDEA-003 se conservan para evaluación. Aproximadamente 60 páginas con ilustraciones, portada y material complementario; paginación dependiente del diseño. Las 10,000 palabras corresponden únicamente a la narración, no a títulos, dedicatorias, agradecimientos ni paratextos; definir y verificar conteo reproducible antes de publicar.
+Argumento candidato: una familia afronta una dificultad que parece imposible; una niña descubre que muchas contribuciones pequeñas pueden transformar la situación. Su iniciativa moviliza a un pueblo, reconcilia amistades y familias, une generaciones, culturas y personas de distintas condiciones económicas. El proceso incluye obstáculos reales y acontecimientos inesperados. El cambio alcanza tanto a quienes reciben como a quienes ofrecen ayuda. Personajes y argumento ficticios: no atribuir hechos inventados al paciente ni prometer resultados médicos.
+Estructura candidata, no definitiva (1,000 palabras narrativas por capítulo):
+1. El pueblo que olvidó mirarse — Humanidad.
+2. Cuando el hogar tiembla — Familia.
+3. La promesa de una niña — Amor.
+4. El amigo que regresó — Amistad.
+5. Un pedacito de corazón — Generosidad.
+6. Los desconocidos también son hermanos — Fraternidad.
+7. Las heridas que nadie veía — Empatía y reconciliación.
+8. Un pueblo sin fronteras — Integración y unidad.
+9. La noche de los diez mil corazones — Solidaridad.
+10. El mundo que dejamos a nuestros hijos — Esperanza y legado.
+
+Muestra de apertura propuesta (no texto definitivo):
+> La mañana en que Lucía decidió cambiar el mundo, llevaba en el bolsillo veinticinco pesos y una pregunta que ningún adulto había sabido responderle.
+>
+> Tenía nueve años, dos trenzas siempre desiguales y la extraña costumbre de guardar las monedas que encontraba para comprar cosas que nunca eran para ella.
+>
+> Aquella mañana encontró a su abuela llorando frente a la ventana.
+>
+> —Abuela, ¿cuánto cuesta salvar una vida?
+>
+> La mujer permaneció en silencio. Había preguntas para las que ni siquiera sus setenta años tenían respuesta.
+>
+> —A veces, hija, cuesta más de lo que una familia tiene.
+>
+> Lucía abrió lentamente su pequeña mano y dejó caer las monedas sobre la mesa.
+>
+> —Entonces habrá que buscar más familias.
+>
+> Su abuela sonrió entre lágrimas. Ninguna de las dos imaginaba que aquella sencilla respuesta cambiaría para siempre la historia de su pueblo.
+>
+> Y que, muchos años después, miles de personas recordarían aquella mañana como el día en que aprendieron que nadie era demasiado pobre para compartir un pedacito de su corazón.
+
+Criterios editoriales: valores expresados a través de acciones y decisiones de personajes, sin sermones; emoción sin explotación de la tristeza; enganche desde la primera página y al final de cada capítulo; diversidad e integración; continuidad narrativa, lenguaje accesible y final memorable. Mostrar que ayudar también significa compartir, acompañar, escuchar y movilizar a otros, sin exigir dinero ni culpabilizar. Revisar la frase de cierre de la muestra para evitar insinuar que toda persona tiene obligación o capacidad económica de donar.
+Integración con IDEA-003/004/005/006: escribir y revisar previamente la obra, revelar palabras según aportes elegibles verificados, permitir aportes fraccionarios y lectura pública sin obligación de donar. Cada capítulo completado puede generar contenido compartible; mantener la trama legible mediante revelación secuencial inicial. PDF final dedicado y firmado con autorización del paciente, para todos los colaboradores sin distinción de importe. La obra debe tener valor independiente de la campaña y no prometer curación ni presentar donaciones como compra de un producto.
+Mensaje candidato: «No todos podemos cambiar el mundo entero, pero todos podemos cambiar una pequeña parte del mundo de alguien».
+Evaluación final: comparar formatos, títulos, argumento, capítulos, extensión, calidad del enganche, accesibilidad, impacto social potencial, esfuerzo editorial y compatibilidad con la plataforma. Priorizar lanzamiento de recaudación sin esperar al libro completo; desarrollar escritura y revisión en paralelo cuando se apruebe. No afirmar impacto demostrado sin medición. No cerrar decisiones creativas ni alterar propuestas anteriores sin autorización.
 
 ## 6. Reglas comunes de corazones, palabras y grupos
 Un corazón = RD$200 equivalentes; aportes menores se acumulan, mayores generan varios equivalentes. Ejemplo RD$1,000 = cinco corazones, una transacción real. Mostrar transacciones reales por separado de equivalentes; no llamar 10,000 donantes únicos a 10,000 equivalentes. Una sola fuente financiera; asignaciones simbólicas no son nuevos ingresos. Calcular unidades completas sobre total elegible y conservar fracciones; definir tratamiento de comisiones, devoluciones, fondos iniciales y excedentes. No asignar dos veces una unidad; resolver concurrencia, correcciones y conciliación antes de activar selección. El público puede donar sin participar en el juego. No vender palabras ni condicionar la lectura a un pago. Decidir si mural y libro se combinan o son alternativas, sin sumar sus metas ni duplicar fondos.
